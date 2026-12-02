@@ -1,31 +1,29 @@
-# drewb-it.com — Studio 2.0
+# drewb-it.com
 
-The website for **Drew B IT**, Drew Babbitt's web, automation, and AI studio serving small businesses in California's Central Valley.
-
-## Positioning
-
-Three productized, MRR-first service lines with transparent flat pricing:
-
-1. **Websites that work** — custom builds + monthly care plans ($99 / $249 / $499 per month, $0-down build available on the Growth plan)
-2. **Marketing on autopilot** — Instagram/Facebook DM automation on Meta's official APIs (DM Concierge $750 setup, Social Autopilot from $400/mo, Prospecting Engine +$250/mo), with AI marketing/sales research agents on the roadmap
-3. **Claude AI for business** — AI Jumpstart $950, Team Rollout from $2,500, Managed AI from $350/mo, integration consulting $125/hr
+The website for **Drew B.-IT**, Drew Babbitt's web, automation and AI studio for small businesses in California's Central Valley.
 
 ## Pages
 
-- `index.html` — home: positioning, three pillars, featured work, process, about
-- `work.html` — the galleria: live iframe previews of every production site + automation case studies
-- `services.html` — full pricing for all three pillars, add-ons, FAQ
-- `contact.html` — free discovery-call funnel (email-first, no backend needed)
-- `shepherdandme/` — client redesign concept (The Shepherd & Me), left untouched
+- `index.html`: home. Positioning, the three services, the Dickerson Law story, process, why monthly, about, FAQ.
+- `work.html`: live previews of client sites (click to load) and the automation systems behind them.
+- `services.html`: every plan and price for websites, marketing automation and Claude AI, plus FAQ.
+- `contact.html`: email-first funnel (three free fixes, or the free 30-minute call). No backend needed.
+- `404.html`: not-found page. Uses root-absolute paths because GitHub Pages serves it at any URL.
+- `ahsoakdale/`, `shepherdandme/`, `aisl-claude-netsuite-connector/`, `whatnot-cards/`: client and demo folders. Leave them alone when editing the main site.
 
 ## Stack
 
-Vanilla HTML/CSS/JS — no build step, no framework, $0 hosting on GitHub Pages behind the `drewb-it.com` custom domain (see `CNAME`). Design system lives in `styles.css` (Fraunces + Inter, deep navy + burnt orange). Shared behavior (mobile nav, scroll reveals) in `script.js`.
+Plain HTML, CSS and JavaScript. No build step, no framework, hosted on GitHub Pages at the `drewb-it.com` custom domain (see `CNAME`).
 
-The work galleria embeds live subsites (`/dickerson-law-site/`, `/shepherdandme/`, `/crayon-crate-demo/`, `/dabomb-breaks/`, `/drewbeeerips/`) as scaled, non-interactive iframes so previews are always current with zero screenshot maintenance.
+- `styles.css`: the whole design system (v3 "Valley Line"). Brand colors from `BRAND_KIT.md`: navy `#0F2B46`, orange `#D97132`, cream `#F2EDE3`, olive. Type is Zilla Slab and Public Sans. Light and dark mode both supported.
+- `script.js`: mobile nav, footer year, the illustrated valley scene (water tower, almond rows, circuit traces) drawn into any `.scene` element, and click-to-load live previews.
+- `.nojekyll`: turns off Jekyll so folders that start with a dot, like `/.well-known/`, get published. Needed for the Apple app-site-association file the Plaid hookup will add.
+
+Other repos in the account (for example `dickerson-law-site`, `crayon-crate-demo`) publish as project pages under this domain, such as `drewb-it.com/dickerson-law-site/`.
 
 ## Editing
 
-- Prices and plan contents: `services.html` (mirrored on the home-page pillar cards)
-- Adding a portfolio piece: copy a `.work-card` block in `work.html`
-- Contact email is `drew@drewb-it.com` everywhere — update in all four pages if it changes
+- Prices live in `services.html`. The three "from" prices are repeated on the home page service rows.
+- To add a portfolio piece, copy one `<article class="work">` block in `work.html`.
+- The contact email is `drew@drewb-it.com` on every page.
+- Style rule: no em dashes or en dashes anywhere in copy, code or comments.
