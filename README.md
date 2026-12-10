@@ -25,5 +25,5 @@ Other repos in the account (for example `dickerson-law-site`, `crayon-crate-demo
 
 - Prices live in `services.html`. The three "from" prices are repeated on the home page service rows.
 - To add a portfolio piece, copy one `<article class="work">` block in `work.html`.
-- The contact email is `drewbabbitt@icloud.com` on every page (drew@drewb-it.com was retired, Dec 2026: no mailbox behind it).
+- The contact email is `drew@drewb-it.com` on every page.
 - Style rule: no em dashes or en dashes anywhere in copy, code or comments.
